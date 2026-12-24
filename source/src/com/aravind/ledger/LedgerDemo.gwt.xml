@@ -1,0 +1,17 @@
+<module rename-to="ledger">
+  <inherits name="com.google.gwt.core.Core"/>
+  <inherits name="org.springframework.SpringStubs"/>
+  <inherits name="jakarta.JakartaStubs"/>
+  <!-- the project's own classes, compiled unchanged from src/main/java -->
+  <source path="controller"/>
+  <source path="dto"/>
+  <source path="entity"/>
+  <source path="exception"/>
+  <source path="repository"/>
+  <source path="service"/>
+  <!-- demo-only code: in-memory store instead of JPA/MySQL -->
+  <source path="demo"/>
+  <super-source path="jre"/>
+  <entry-point class="com.aravind.ledger.demo.DemoEntryPoint"/>
+  <add-linker name="sso"/>
+</module>

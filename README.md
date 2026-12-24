@@ -4,6 +4,10 @@ A double-entry ledger service built with Spring Boot: accounts, atomic
 transfers, statement retrieval, and a daily reconciliation job that matches
 internal ledger entries against an external statement feed.
 
+**Live demo:** https://aravindashok18.github.io/aravindgithub/ runs this
+project's Java classes in your browser (compiled with GWT, with an in-memory
+store instead of MySQL).
+
 ## Stack
 
 Java 21, Spring Boot 3.3, Spring Data JPA, MySQL (production) / H2 (local
